@@ -1,0 +1,11 @@
+/*
+Theme Name: DSS Teraxis
+Description: Theme hijo de DSS Theme Core para Teraxis, centro de fisioterapia.
+Author: DSS Network
+Template: dss-theme-core
+Version: 2.3.1
+Requires PHP: 8.0
+Text Domain: teraxis
+*/
+
+/* Los estilos van en assets/css/theme.css (se carga solo). Este archivo solo identifica el theme. */
